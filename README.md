@@ -1,6 +1,6 @@
 # SnapJoy Official Website
 
-SnapJoy CO., LIMITED - Mobile Game Publisher Official Website
+SnapJoy Inc. - Mobile Game Publisher Official Website
 
 ## 🎮 About SnapJoy
 
@@ -39,13 +39,13 @@ SnapJoy is a passionate mobile game publisher dedicated to creating engaging and
 
 ## 🌐 Website
 
-Visit us at: [www.snapjoy.cc](https://www.snapjoy.cc)
+Visit us at: [snapjoy.net](https://snapjoy.net)
 
 ## 📧 Contact
 
-Email: contact@snapjoy.cc
-Company: SnapJoy CO., LIMITED
+Email: contact@snapjoy.net
+Company: SnapJoy Inc.
 
 ---
 
-© 2025 SnapJoy CO., LIMITED. All rights reserved.
+© 2025 SnapJoy Inc. All rights reserved.
