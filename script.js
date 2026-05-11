@@ -119,6 +119,9 @@ const translations = {
         "contact.email.body": "Hello SnapJoy Team,\n\nI would like to inquire about...\n\nBest regards,",
         "contact.company.title": "Company",
         "contact.company.value": "SnapJoy CO., LIMITED",
+        "privacy.title": "Privacy Policy",
+        "privacy.description": "Review how SnapJoy Co., Limited collects, uses, and protects information for our mobile games and related services.",
+        "privacy.link": "View Privacy Policy",
         "footer.tagline": "Creating Joyful Gaming Experiences",
         "footer.rights": "All rights reserved.",
         "footer.copyright": "© 2025 SnapJoy CO., LIMITED.",
@@ -250,6 +253,9 @@ const translations = {
         "contact.email.body": "您好 SnapJoy 团队，\n\n我想咨询关于...\n\n此致\n敬礼",
         "contact.company.title": "公司",
         "contact.company.value": "SnapJoy CO., LIMITED",
+        "privacy.title": "隐私政策",
+        "privacy.description": "了解 SnapJoy Co., Limited 如何为我们的手机游戏及相关服务收集、使用和保护信息。",
+        "privacy.link": "查看隐私政策",
         "footer.tagline": "创造快乐的游戏体验",
         "footer.rights": "版权所有。",
         "footer.copyright": "© 2025 SnapJoy CO., LIMITED.",
@@ -381,6 +387,9 @@ const translations = {
         "contact.email.body": "SnapJoyチーム様\n\n以下についてお問い合わせいたします...\n\nよろしくお願いいたします。",
         "contact.company.title": "会社",
         "contact.company.value": "SnapJoy CO., LIMITED",
+        "privacy.title": "プライバシーポリシー",
+        "privacy.description": "SnapJoy Co., Limitedがモバイルゲームおよび関連サービスで情報を収集、使用、保護する方法をご確認ください。",
+        "privacy.link": "プライバシーポリシーを見る",
         "footer.tagline": "楽しいゲーム体験を創造",
         "footer.rights": "全著作権所有。",
         "footer.copyright": "© 2025 SnapJoy CO., LIMITED.",
@@ -512,6 +521,9 @@ const translations = {
         "contact.email.body": "안녕하세요 SnapJoy 팀,\n\n다음에 대해 문의드리고 싶습니다...\n\n감사합니다.",
         "contact.company.title": "회사",
         "contact.company.value": "SnapJoy CO., LIMITED",
+        "privacy.title": "개인정보 보호정책",
+        "privacy.description": "SnapJoy Co., Limited가 모바일 게임 및 관련 서비스에서 정보를 수집, 사용, 보호하는 방식을 확인하세요.",
+        "privacy.link": "개인정보 보호정책 보기",
         "footer.tagline": "즐거운 게임 경험 창조",
         "footer.rights": "모든 권리 보유.",
         "footer.copyright": "© 2025 SnapJoy CO., LIMITED.",
@@ -838,7 +850,7 @@ function setupIntersectionObserver() {
     }, observerOptions);
 
     // Observe elements for animation
-    const animatedElements = document.querySelectorAll('.game-card, .about-content, .contact-info, .stats');
+    const animatedElements = document.querySelectorAll('.game-card, .about-content, .contact-info, .privacy-content, .stats');
     animatedElements.forEach(el => {
         el.style.opacity = '0';
         el.style.transform = 'translateY(30px)';

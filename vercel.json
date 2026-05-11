@@ -13,12 +13,20 @@
     {
       "src": "*.js",
       "use": "@vercel/static"
+    },
+    {
+      "src": "Privacy Policy",
+      "use": "@vercel/static"
     }
   ],
   "routes": [
     {
       "src": "/",
       "dest": "/index.html"
+    },
+    {
+      "src": "/privacy-policy",
+      "dest": "/Privacy Policy"
     }
   ],
   "headers": [
