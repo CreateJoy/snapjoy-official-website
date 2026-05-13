@@ -1358,8 +1358,15 @@ body {
     max-width: 720px;
 }
 
-.privacy-link {
+.privacy-actions {
     flex: 0 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    gap: 1rem;
+}
+
+.privacy-link {
     display: inline-flex;
     align-items: center;
     justify-content: center;
@@ -1372,6 +1379,12 @@ body {
     text-decoration: none;
     box-shadow: var(--shadow-soft);
     transition: all 0.3s ease;
+}
+
+.privacy-link-secondary {
+    background: white;
+    color: var(--primary-purple);
+    border: 1px solid var(--border-light);
 }
 
 .privacy-link:hover {
@@ -1672,6 +1685,11 @@ body {
         flex-direction: column;
         align-items: flex-start;
         padding: 2rem;
+    }
+
+    .privacy-actions {
+        width: 100%;
+        justify-content: stretch;
     }
 
     .privacy-link {
