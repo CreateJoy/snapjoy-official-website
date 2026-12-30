@@ -577,7 +577,12 @@ function updateContent() {
             }
         }
     });
-    
+
+    document.querySelectorAll('[data-zh-href]').forEach(link => {
+        link.dataset.defaultHref ??= link.getAttribute('href');
+        link.setAttribute('href', currentLanguage === 'zh' ? link.dataset.zhHref : link.dataset.defaultHref);
+    });
+
     // Update placeholder texts for form inputs
     const placeholderElements = document.querySelectorAll('[data-i18n-placeholder]');
     placeholderElements.forEach(element => {
